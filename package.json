@@ -1,0 +1,16 @@
+{
+  "name": "ap-police-portal",
+  "version": "1.0.0",
+  "description": "AP Police Portal with SQLite sync, QR profile, login Old Guntur A.P",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "express": "^4.19.2"
+  }
+}
